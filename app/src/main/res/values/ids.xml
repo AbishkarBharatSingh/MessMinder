@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="drawer_layout" type="id" />
+    <item name="navigation_drawer" type="id" />
+    <item name="textMonth" type="id" />
+    <item name="textAmount" type="id" />
+    <item name="textStatus" type="id" />
+    <item name="fragment_container" type="id" />
+</resources>

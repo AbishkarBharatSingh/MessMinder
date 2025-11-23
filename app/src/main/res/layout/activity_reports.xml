@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <!-- Main Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/white"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/main_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@android:color/white">
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="REPORTS DASHBOARD"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:gravity="center"
+                android:layout_marginBottom="30dp" />
+
+            <!-- Availability Report Button -->
+            <Button
+                android:id="@+id/btn_availability_report"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="70dp"
+                android:text="Availability Report"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#C0C0C0"
+                android:textSize="18sp"
+                android:padding="20dp"
+                android:layout_marginBottom="15dp"
+                android:textAllCaps="false" />
+
+            <!-- Payment Report Button -->
+            <Button
+                android:id="@+id/btn_payment_report"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="70dp"
+                android:text="Payment Report"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#C0C0C0"
+                android:textSize="18sp"
+                android:padding="20dp"
+                android:layout_marginBottom="15dp"
+                android:textAllCaps="false" />
+
+            <!-- Check-in Report Button -->
+            <Button
+                android:id="@+id/btn_checkin_report"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="70dp"
+                android:text="Check-in Report"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#C0C0C0"
+                android:textSize="18sp"
+                android:padding="20dp"
+                android:layout_marginBottom="15dp"
+                android:textAllCaps="false" />
+
+            <!-- Check-out Report Button -->
+            <Button
+                android:id="@+id/btn_checkout_report"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="70dp"
+                android:text="Check-out Report"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#C0C0C0"
+                android:textSize="18sp"
+                android:padding="20dp"
+                android:layout_marginBottom="15dp"
+                android:textAllCaps="false" />
+
+            <!-- Booking Report Button -->
+            <Button
+                android:id="@+id/btn_booking_report"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="70dp"
+                android:text="Booking Report"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#C0C0C0"
+                android:textSize="18sp"
+                android:padding="20dp"
+                android:layout_marginBottom="15dp"
+                android:textAllCaps="false" />
+
+            <!-- User Report Button -->
+            <Button
+                android:id="@+id/btn_user_report"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="70dp"
+                android:text="User Report"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#C0C0C0"
+                android:textSize="18sp"
+                android:padding="20dp"
+                android:layout_marginBottom="15dp"
+                android:textAllCaps="false" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Navigation Drawer -->
+    <LinearLayout
+        android:id="@+id/navigation_drawer"
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:orientation="vertical"
+        android:background="@android:color/white" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

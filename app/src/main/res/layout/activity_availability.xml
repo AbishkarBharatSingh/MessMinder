@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Configuration Section -->
+        <LinearLayout
+            android:id="@+id/configurationSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/border_black"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hostel Configuration Setup"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:gravity="center"
+                android:layout_marginBottom="24dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Number of Floors:"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/etTotalFloors"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter total floors (e.g., 5)"
+                android:inputType="number"
+                android:padding="12dp"
+                android:textColor="@android:color/black"
+                android:textColorHint="#666666"
+                android:background="@drawable/border_black"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnGenerateFloors"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Generate Floor Configuration"
+                android:padding="12dp"
+                android:background="@drawable/button_border_black"
+                android:textColor="@android:color/black"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Dynamic Floor Configuration Layout -->
+            <LinearLayout
+                android:id="@+id/floorConfigLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/border_black" />
+
+            <Button
+                android:id="@+id/btnSaveConfiguration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Save All Configuration"
+                android:padding="12dp"
+                android:background="@drawable/button_border_black"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="16dp"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnCheckAvailability"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Check Room Availability"
+                android:padding="12dp"
+                android:background="@drawable/button_border_black"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="16dp" />
+
+        </LinearLayout>
+
+        <!-- Availability Section -->
+        <LinearLayout
+            android:id="@+id/availabilitySection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/border_black"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <!-- Header -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Room Availability"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:gravity="center"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Filter Section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/border_black"
+                android:layout_marginBottom="16dp">
+
+                <!-- Sharing Type Selector -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Select Sharing Type"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black"
+                    android:layout_marginBottom="8dp" />
+
+                <Spinner
+                    android:id="@+id/spinnerSharingType"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/border_black"
+                    android:padding="12dp"
+                    android:popupBackground="@android:color/white"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Status Filter -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Filter by Status"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black"
+                    android:layout_marginBottom="8dp" />
+
+                <RadioGroup
+                    android:id="@+id/radioGroupStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="@drawable/border_black"
+                    android:padding="12dp">
+
+                    <RadioButton
+                        android:id="@+id/radioAvailable"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Available"
+                        android:textColor="@android:color/black"
+                        android:checked="true" />
+
+                    <RadioButton
+                        android:id="@+id/radioOccupied"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Occupied"
+                        android:textColor="@android:color/black" />
+
+                </RadioGroup>
+
+            </LinearLayout>
+
+            <!-- Rooms RecyclerView -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewRooms"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

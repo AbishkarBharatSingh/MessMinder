@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#C0C0C0">
+
+    <!-- Notice Title -->
+    <TextView
+        android:id="@+id/tv_notification_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notice Title"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="12dp"
+        android:background="@android:color/white"
+        android:padding="12dp" />
+
+    <!-- Notice Content -->
+    <TextView
+        android:id="@+id/tv_notification_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notice content will appear here..."
+        android:textSize="16sp"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="12dp"
+        android:background="@android:color/white"
+        android:padding="16dp"
+        android:minHeight="80dp" />
+
+    <!-- Notice Date -->
+    <TextView
+        android:id="@+id/tv_notification_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sent on: 2024-01-01 12:00:00"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:gravity="end"
+        android:textStyle="italic" />
+
+</LinearLayout>
